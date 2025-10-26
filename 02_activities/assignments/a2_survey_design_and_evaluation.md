@@ -9,8 +9,17 @@ The goal of this assignment is to practice developing and evaluating sampling ma
 Select one of the scenarios below and design a survey to meet the need(s) outlined in the prompt.
 
 1.	In two to three sentences, describe the purpose of your survey
+This survey aims to identify the key factors driving high turnover rates in entry- and lower-level positions at our tech company. The purpose is to gather actionable insights about workplace satisfaction, career development opportunities, and organizational culture to inform retention strategies and improve employee experience.
+
 2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.
+All current employees in entry- and lower-level positions across all departments
+
 3.	Write a 5-10 question survey to address your chosen scenario below.
+(a) How satisfied are you with your current role and responsibilities at our company?
+(b) How likely are you to recommend our company as a great place to work to friends or colleagues? 
+(c) Which of the following factors most significantly impacts your job satisfaction? 
+(d) How supported do you feel in your professional development and career advancement within the company?
+(e) What changes would most improve your experience working here? 
 
 ##### Scenarios
 1.	You work in the Human Resources Department at a large tech company. Over the past few months, the company has been experiencing a high turnover rate across many of its departments, specifically within the entry- and lower-level positions. The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction.
@@ -71,7 +80,29 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample type: Stratified multi-stage probability sample. Statistics Canada used a complex sampling design that involved stratification by geography and other demographic factors, with multiple stages of selection.
+
+Sample size: 22,433 respondents aged 15 and older participated in the survey across Canada.
+
+Target population: Non-institutionalized Canadian residents aged 15 and over in the ten provinces.
+
+Sampling frame: The Labour Force Survey (LFS) frame was used as the sampling frame, which covers approximately 98% of the Canadian population.
+
+Survey mode(s): Computer-assisted telephone interviewing (CATI) was the primary mode, with some cases completed through computer-assisted personal interviewing (CAPI) when necessary.
+
+Timeline: Data collection occurred from February to December 2018, with the reference period covering activities during the 12 months preceding the interview.
+
+Response rate: The overall response rate was 53.5%, which is calculated from the sampled households that completed the survey.
+
+Weights: The data include several weights: sampling weight, non-response adjustment weight, and final weight to ensure representativeness of the Canadian population. Calibration to population totals was also performed.
+
+Data processing: Extensive data processing included coding of open-ended responses, consistency checks, and imputation for missing data using donor imputation methods.
+
+Cleaning, imputation, etc: Statistics Canada employed automated and manual editing procedures, with hot-deck imputation used for item non-response. Donor records were selected based on similar characteristics to ensure appropriate imputation.
+
+Sources of error: The main sources of error include sampling error (measured through coefficients of variation), non-response bias, coverage error (approximately 2% of population excluded from frame), and measurement error from self-reporting of volunteer activities and charitable giving.
+
+Limitations, known biases, etc: Known limitations include potential recall bias for activities occurring throughout the year, social desirability bias in reporting charitable behaviors, and exclusion of institutionalized populations and those in remote areas. The response rate of 53.5% may introduce non-response bias.
 ```
 
 ## Rubric
